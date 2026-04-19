@@ -1,0 +1,12 @@
+opencv-python
+gradio
+ultralytics
+pandas
+plotly
+numpy
+mediapipe
+matplotlib
+jinja2
+pillow
+groq
+python-dotenv
